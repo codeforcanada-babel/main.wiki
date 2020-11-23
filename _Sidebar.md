@@ -1,5 +1,13 @@
-AAAAAA
-- A1
-- A2
+Basics
+- Welcome
+- Project Definition
+- Definitions
 
-BBBBB
+Technical Info
+- Rules as Code
+- Open Fisca
+- NLP
+
+Sprints
+- Sprint 0
+- Sprint 1
