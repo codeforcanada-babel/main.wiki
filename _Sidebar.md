@@ -1,5 +1,5 @@
 Basics
-- [Welcome](https://github.com/codeforcanada-babel/main/wiki/welcome)
+- [Welcome](https://github.com/codeforcanada-babel/main/wiki/home)
 - [Project Definition](https://github.com/codeforcanada-babel/main/wiki/project-definition)
 - [Glossary](https://github.com/codeforcanada-babel/main/wiki/Glossary)
 
