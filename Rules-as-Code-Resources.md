@@ -1,0 +1,1 @@
+This is a list of resources  related to the concept of Rules as Code (and Computational Law)
