@@ -1,7 +1,7 @@
 Basics
 - Welcome
 - Project Definition
-- Glossary
+- [Glossary](https://github.com/codeforcanada-babel/main/wiki/Glossary)
 
 Technical Info
 - Rules as Code
