@@ -5,6 +5,14 @@ Links:
 - Documentation: https://openfisca.org/doc/
 - It has been used by various countries for different proofs of concept.
 
+Team presentation (sprint 1 - Nov 2020): 
+- https://drive.google.com/file/d/1kjnBdLlQWoa2ruEqGlJvj6q-G9ZnGrnN/view?usp=sharing
+
+Github repos:
+- Main: https://github.com/openfisca
+- Country template: https://github.com/openfisca/country-template/
+- Core: https://github.com/openfisca/openfisca-core
+
 ## France
 
 ### Basic income project
@@ -36,7 +44,22 @@ People:
 
 
 
-
 ## New Zealand
 
+### Rapu Ture
+
+
+Digital tech is transformative but takes longer to transform govt services. Existing legislation can be a barrier to digital service transformation. This project experiments with using machine-consumable legislation.
+
+API [Library](http://nz.openfisca.org/) that lets you explore and call legislative rules
+
+Illustrative [example](http://nz.openfisca.org/scenarios/168) of Child disability allowance eligbility
+
+[Github repo]( https://github.com/BetterRules/openfisca-aotearoa)
+
+
+## Canada
+
+There appears to be some work on creating an easier-to-understand version of the CERB algorithm
+- Repo: https://github.com/wombatwombat/OpenFisca-Canada
 
