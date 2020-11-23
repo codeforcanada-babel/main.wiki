@@ -1,7 +1,7 @@
 Basics
 - Welcome
 - Project Definition
-- Definitions
+- Glossary
 
 Technical Info
 - Rules as Code
