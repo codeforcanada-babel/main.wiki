@@ -1,9 +1,9 @@
-OpenFisca is an open-source platform that allows you to perform various operations on Rules as Code.
+OpenFisca is an open-source platform that allows you to perform various operations on Rules as Code. It has been used by various countries for different proofs of concept.
 
 Links:
 - Main page: https://openfisca.org/en/
 - Documentation: https://openfisca.org/doc/
-- It has been used by various countries for different proofs of concept.
+- Manual: https://buildmedia.readthedocs.org/media/pdf/openfisca/latest/openfisca.pdf
 
 Team presentation (sprint 1 - Nov 2020): 
 - https://drive.google.com/file/d/1kjnBdLlQWoa2ruEqGlJvj6q-G9ZnGrnN/view?usp=sharing
