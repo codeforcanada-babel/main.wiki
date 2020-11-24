@@ -9,6 +9,8 @@ This is a list of resources  related to the concept of Rules as Code (and Comput
 - It is a general principle that can have many applications: Contracts, organizational policies, board games, etc.
 
 ### Background
+Traditional models of creating, managing, and improving government rules (policy, legislation, regulation, etc) were developed for a non-digital environment. This can result in mismatch between intent and implementation (sometimes called the implementation gap).
+
 Much of the work around RaC emerged from the New Zealand Service Innovation Lab, headed by Pia Andrews. They ran experiments that brought programmers into mock legislative drafting processes.
 ** Find some more articles and sources on this
 
@@ -19,6 +21,16 @@ Much of the work around RaC emerged from the New Zealand Service Innovation Lab,
 
 ## New Zealand Case Study
 Link: https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html
+
+3 Weeks exploration to identify opportunities and challenges of creating human and machine-consumable rules for effective service delivery.
+
+Important findings:
+- It is difficult to produce machine-consumable rules if policy has not been developed with this output in mind
+- Not all legislation is suitable for Rules as Code, but a multidisciplinary approach can assist in making clearer rules
+
+Questions and next steps:
+- Identify legislative barriers to data and digital transformation to inform development of standard clauses
+- Work closely with other D7 countries: Canada, Estonia, Israel, New Zealand, South Korea, Uruguay, UK
 
 ## Blawx example
 
