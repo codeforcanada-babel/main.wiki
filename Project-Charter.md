@@ -1,3 +1,4 @@
+This page is intended to capture info about the Project Charter as outlined at the beginning of the fellowship. It is acknowledged that some of the goals will be refined, altered, pushed back, and removed as the project is explored. For an up-to-date definition of the project, see the [Project Definition](https://github.com/codeforcanada-babel/main/wiki/Project-Definition)
 
 ## Background
 
