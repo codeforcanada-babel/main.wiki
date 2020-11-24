@@ -19,6 +19,13 @@ Much of the work around RaC emerged from the New Zealand Service Innovation Lab,
 - If it is machine-consumable, then we can take advantage of automation and computers
 - It is easier to change rules. If the RaC are encoded in software, we can run tests to measure simulations on the potential impact of the change
 
+### Legal considerations
+RaC is closely aligned with the concept of [Legal Formalism](https://en.wikipedia.org/wiki/Legal_formalism), which is the idea that laws should be clear and uncontroversial, so they can be applied unscrupulously. This is in contrast with legal realism, which permits arbitrary discretion in legal judgment to balance interests of affected parties on a case-by-case basis. 
+
+This means that RaC may be more relevant in a civil law context, where laws are taken more literally. It is less relevant to common law, where judicial innovation is the norm. This is an important consideration. Computational law is only as powerful as deductive reasoning in general, but in reality, laws are more complicated than this and open to interpretation. 
+
+Relevant source: http://complaw.stanford.edu/readings/complaw.pdf
+
 ### Ethical Considerations
 Since we are modelling humans, we need to be conscious of the data we use to build the model and also the data that we **omit** from the model. If we leave out some important piece of data when modelling humans, we risk ignoring certain groups.
 
