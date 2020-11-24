@@ -1,6 +1,7 @@
 Basics
 - [Welcome](https://github.com/codeforcanada-babel/main/wiki/welcome)
 - [Team Info](https://github.com/codeforcanada-babel/main/wiki/team-info)
+- [Project Charter](https://github.com/codeforcanada-babel/main/wiki/project-charter)
 - [Project Definition](https://github.com/codeforcanada-babel/main/wiki/project-definition)
 - [Glossary](https://github.com/codeforcanada-babel/main/wiki/Glossary)
 
