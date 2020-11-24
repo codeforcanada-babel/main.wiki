@@ -3,7 +3,6 @@ Basics
 - [Team Info](https://github.com/codeforcanada-babel/main/wiki/team-info)
 - [Project Charter](https://github.com/codeforcanada-babel/main/wiki/project-charter)
 - [Project Definition](https://github.com/codeforcanada-babel/main/wiki/project-definition)
-- [Glossary](https://github.com/codeforcanada-babel/main/wiki/Glossary)
 
 Technical Info
 - [Rules as Code](https://github.com/codeforcanada-babel/main/wiki/rules-as-code)
