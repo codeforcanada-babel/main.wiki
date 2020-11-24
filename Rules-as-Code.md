@@ -24,6 +24,7 @@ Since we are modelling humans, we need to be conscious of the data we use to bui
 
 ## New Zealand Case Study
 Link: https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html
+Related Article: https://apolitical.co/en/solution_article/new-zealand-explores-machine-readable-laws-to-transform-government
 
 3 Weeks exploration to identify opportunities and challenges of creating human and machine-consumable rules for effective service delivery.
 
