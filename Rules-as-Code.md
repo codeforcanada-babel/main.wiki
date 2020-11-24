@@ -19,6 +19,9 @@ Much of the work around RaC emerged from the New Zealand Service Innovation Lab,
 - If it is machine-consumable, then we can take advantage of automation and computers
 - It is easier to change rules. If the RaC are encoded in software, we can run tests to measure simulations on the potential impact of the change
 
+### Ethical Considerations
+Since we are modelling humans, we need to be conscious of the data we use to build the model and also the data that we **omit** from the model. If we leave out some important piece of data when modelling humans, we risk ignoring certain groups.
+
 ## New Zealand Case Study
 Link: https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html
 
