@@ -23,8 +23,8 @@ Much of the work around RaC emerged from the New Zealand Service Innovation Lab,
 Since we are modelling humans, we need to be conscious of the data we use to build the model and also the data that we **omit** from the model. If we leave out some important piece of data when modelling humans, we risk ignoring certain groups.
 
 ## New Zealand Case Study
-Link: https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html
-Related Article: https://apolitical.co/en/solution_article/new-zealand-explores-machine-readable-laws-to-transform-government
+- Link: https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html
+- Related Article: https://apolitical.co/en/solution_article/new-zealand-explores-machine-readable-laws-to-transform-government
 
 3 Weeks exploration to identify opportunities and challenges of creating human and machine-consumable rules for effective service delivery.
 
