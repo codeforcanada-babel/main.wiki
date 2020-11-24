@@ -17,6 +17,8 @@ Much of the work around RaC emerged from the New Zealand Service Innovation Lab,
 - If it is machine-consumable, then we can take advantage of automation and computers
 - It is easier to change rules. If the RaC are encoded in software, we can run tests to measure simulations on the potential impact of the change
 
+## New Zealand Case Study
+Link: https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html
 
 ## Blawx example
 
