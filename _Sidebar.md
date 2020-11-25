@@ -11,4 +11,4 @@ Technical Info
 
 Sprints
 - [Sprint 0](https://github.com/codeforcanada-babel/main/wiki/sprint-0)
-- [Sprint 1](https://github.com/codeforcanada-babel/main/wiki/sprint-1)
+- [Sprint 1](https://github.com/codeforcanada-babel/main/wiki/sprint-1:-nemo)
