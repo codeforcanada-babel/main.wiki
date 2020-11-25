@@ -1,3 +1,7 @@
+## The Team
+
+(intros)
+
 ## Team Values
 
 ### Agile
