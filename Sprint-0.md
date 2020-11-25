@@ -1,4 +1,4 @@
-Sprint 0 was a 3-day mini-sprint we did during our onboard to dive into our project charter as defined by our government partner (ESDC) and start working towards a solution.
+Sprint 0 was a 3-day mini-sprint we did during our onboarding. It gave us the opportunity to dive into our project charter as defined by our government partner (ESDC) and start working towards a solution as a team. 
 
 ## Sprint Goals
 - Begin making connections with allies and stakeholders. This could include people who have experience working in government, people at the ESDC, and anyone who has done related work.
