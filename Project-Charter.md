@@ -1,10 +1,10 @@
-This page is intended to capture info about the Project Charter as outlined at the beginning of the fellowship. It is acknowledged that some of the goals will be refined, altered, pushed back, and removed as the project is explored. For an up-to-date definition of the project, see the [Project Definition](https://github.com/codeforcanada-babel/main/wiki/Project-Definition)
+This page describes the Project Charter as outlined at the beginning of the Code for Canada fellowship. We acknowledge that some of the goals will be refined, altered, pushed back, and removed as the project is explored. For an up-to-date definition of the project, see the [Project Definition](https://github.com/codeforcanada-babel/main/wiki/Project-Definition)
 
 ## Background
 
 The ESDC delivers programs to many clients (old age security, CPP, EI, student loans, RESPs, etc). These programs are subject to laws and policy, some of which dates back decades. To ensure compliance, the ESDC has operational guideline and directives on how to handle applications and claims. In many cases, this guidance is unclear, conflicting, and outdated. Making changes in one place can have unintended consequences elsewhere, and it is hard to predict how a change to a program will affect people.
 
-The ESDC has begun a transformational project to change how it delivers benefits. The goal of the Benefits Delivery Modernization project (BDM) is a multi-year long initiative to modernize tools and processes that deliver important social benefits to the public.
+The ESDC has begun a transformation project to change how it delivers benefits. The goal of the Benefits Delivery Modernization project (BDM) is a multi-year long initiative to modernize tools and processes that deliver important social benefits to the public.
 
 
 ## Goals
